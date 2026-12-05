@@ -13,6 +13,21 @@ public class CameraRectangle : MonoBehaviour, ICameraCustomDrag
     public void OnCurrentDrag()
     {
         rectTransform.position = Input.mousePosition;
+        ClampPosition();
+    }
+
+    private void ClampPosition()
+    {
+        Vector2 apos = rectTransform.anchoredPosition;
+        float xpos = apos.x;
+        xpos = Mathf.Clamp(xpos, 0 - Screen.width/2, Screen.width/2);
+        apos.x = xpos;
+
+        float ypos = apos.y;
+        ypos = Mathf.Clamp(ypos, 0 - Screen.height/2, Screen.height/2);
+        apos.y = ypos;
+
+        rectTransform.anchoredPosition = apos;
     }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created

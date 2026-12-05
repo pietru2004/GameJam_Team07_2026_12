@@ -1,16 +1,28 @@
+using System.Collections.Generic;
+using TMPro;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class NPC : MonoBehaviour
 {
+    [SerializeField]public string name = "";
     private bool canSpeak = true;
-    
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+        
     void Start()
     {
         
     }
-    public void Interact() { 
-    
+    public void OnCollisionEnter3D(Collision other)
+    {
+        if (canSpeak)
+        {
+            if (other.collider.CompareTag("Player") && Input.GetButtonDown("E")) {
+            Interact();
+            }
+        }
+    }
+    public void Interact() {
+
     }
     void Update()
     {

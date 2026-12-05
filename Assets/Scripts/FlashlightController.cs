@@ -11,13 +11,21 @@ public class FlashlightController : MonoBehaviour
     [SerializeField]
     float Cooldown;
     bool ableToFlash = true;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    Light flashlight;
+    Collider lightCollider;
+
     void Start()
     {
-        
+        flashlight = this.gameObject.GetComponent<Light>();
+        lightCollider = this.gameObject.GetComponent<Collider>();
+    }
+    private void OnTriggerEnter(Collider other)
+    {
+        Debug.Log("Trigger hit: " + other.name + " tag: " + other.tag);
+        if (other.gameObject.layer == 7)
+            other.gameObject.GetComponent<EnemyScript>().touchedLight();
     }
 
-    // Update is called once per frame
     void Update()
     {
         if (Input.GetButton("Flash"))
@@ -29,10 +37,12 @@ public class FlashlightController : MonoBehaviour
         if (ableToFlash)
         {
             ableToFlash = false;
-            this.gameObject.GetComponent<Light>().enabled = true;
+            flashlight.enabled = true;
+            lightCollider.enabled = true;
             Debug.Log("Flashing");
             yield return new WaitForSeconds(ActiveTime);
-            this.gameObject.GetComponent<Light>().enabled = false;
+            flashlight.enabled = false;
+            lightCollider.enabled = false;
             yield return new WaitForSeconds(Cooldown);
             ableToFlash = true;
         }

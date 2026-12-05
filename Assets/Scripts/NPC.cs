@@ -9,6 +9,7 @@ public class NPC : MonoBehaviour
 {
     public NPCDialogue dialogueData;
     public DialogueController dialogueUI;
+    [SerializeField]private GameObject canTalkFlag;
     private bool isTyping = false;
     private int index = 0;
     public bool dialogueActive = false;
@@ -24,6 +25,7 @@ public class NPC : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
+            canTalkFlag.SetActive(true);
             playerDetected = true;
         }
     }
@@ -31,11 +33,13 @@ public class NPC : MonoBehaviour
     public void OnTriggerExit(Collider other)
     {
         playerDetected = false;
+        canTalkFlag.SetActive(false);
         EndDialogue();
 
     }
     void Update()
     {
+        
         if (playerDetected && Input.GetKeyDown(KeyCode.E)) {
             Interact();
         }

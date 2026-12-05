@@ -3,6 +3,7 @@ using UnityEngine;
 [RequireComponent(typeof(Rigidbody))]
 public class RigidbodyPlayerController : MonoBehaviour
 {
+    
     [Header("Movement")]
     public float walkSpeed = 5f;
     public float runSpeed = 9f;

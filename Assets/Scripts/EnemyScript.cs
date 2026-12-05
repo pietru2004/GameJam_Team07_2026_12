@@ -10,6 +10,7 @@ public class EnemyScript : MonoBehaviour
     public bool chasing;
     [SerializeField]
     float speed;
+    public float player_detect_range=3;
     Vector3 startPos;
     GameObject player;
     Rigidbody body;
@@ -27,6 +28,10 @@ public class EnemyScript : MonoBehaviour
     //assuming Idle chase and escape behavior
     void Update()
     {
+        Debug.Log(Vector3.Distance(transform.position, player.transform.position));
+        if (!chasing){
+            chasing =  Vector3.Distance(transform.position, player.transform.position)<=player_detect_range;
+        }
         if (chasing) {
             transform.position = Vector3.MoveTowards(transform.position, player.transform.position, speed * Time.deltaTime);
         }

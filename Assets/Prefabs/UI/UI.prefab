@@ -302,6 +302,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Dialogue
       objectReference: {fileID: 0}
+    - target: {fileID: 3360069372276550138, guid: 3302ea72a06befe40943b500af972e35, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4418511677196659403, guid: 3302ea72a06befe40943b500af972e35, type: 3}
       propertyPath: m_Pivot.x
       value: 0

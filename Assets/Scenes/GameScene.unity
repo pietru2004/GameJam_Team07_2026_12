@@ -149,7 +149,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3222505404588368766, guid: fb0972f37eb8b414db3bcbaff481399c, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4307461651471209969, guid: fb0972f37eb8b414db3bcbaff481399c, type: 3}
       propertyPath: m_margin.y
@@ -983,6 +983,10 @@ PrefabInstance:
     - target: {fileID: 2471928082075499393, guid: 36927437649c1694a82f35dc0438f5f3, type: 3}
       propertyPath: m_Name
       value: Enemy
+      objectReference: {fileID: 0}
+    - target: {fileID: 5307543806231271937, guid: 36927437649c1694a82f35dc0438f5f3, type: 3}
+      propertyPath: chasing
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7809983933961233120, guid: 36927437649c1694a82f35dc0438f5f3, type: 3}
       propertyPath: m_LocalPosition.x

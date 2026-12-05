@@ -5,7 +5,7 @@ using UnityEngine;
 
 public class EnemyScript : MonoBehaviour
 {
-    bool hasBeenLit = false;
+    public bool hasBeenLit = false;
     public bool pos1Reached = false;
     public bool chasing;
     [SerializeField]
@@ -24,6 +24,7 @@ public class EnemyScript : MonoBehaviour
         
     }
 
+    //assuming Idle chase and escape behavior
     void Update()
     {
         if (chasing) {
@@ -33,12 +34,14 @@ public class EnemyScript : MonoBehaviour
         {
             if(!pos1Reached)
                 transform.position = Vector3.MoveTowards(transform.position, escapePosition1.position, speed * Time.deltaTime);
-            if (transform.position.Compare(escapePosition1.position, 5))
-            {
-                pos1Reached = true;
-            }
             else
                 transform.position = Vector3.MoveTowards(transform.position, escapePosition2.position, speed * Time.deltaTime);
+            if (Vector3.Distance(transform.position, escapePosition1.position) <= 3)
+            {
+                Debug.Log("Reached");
+                pos1Reached = true;
+            }
+            
         }
 
     }

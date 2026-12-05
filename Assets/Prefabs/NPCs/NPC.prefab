@@ -180,6 +180,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NPC
   dialogueData: {fileID: 11400000, guid: a6eb70bcea037f940a61c156029f5f4d, type: 2}
   dialogueUI: {fileID: 0}
+  canTalkFlag: {fileID: 7990161668956153288}
   dialogueActive: 0
 --- !u!1 &7990161668956153288
 GameObject:

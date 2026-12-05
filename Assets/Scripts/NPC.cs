@@ -9,7 +9,7 @@ public class NPC : MonoBehaviour
 {
     public NPCDialogue dialogueData;
     public DialogueController dialogueUI;
-    [SerializeField]private GameObject canTalkFlag;
+    [SerializeField]private GameObject canTalkFlag= null;
     private bool isTyping = false;
     private int index = 0;
     public bool dialogueActive = false;

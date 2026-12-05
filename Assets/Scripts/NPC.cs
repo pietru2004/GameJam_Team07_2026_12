@@ -5,27 +5,30 @@ using UnityEngine;
 
 public class NPC : MonoBehaviour
 {
-    [SerializeField]public string name = "";
+    [SerializeField]public string name = "1";
+
     private bool canSpeak = true;
-        
-    void Start()
-    {
-        
-    }
-    public void OnCollisionEnter3D(Collision other)
+    private bool playerDetected = false;
+    public void OnTiggerEnter3D(Collision other)
     {
         if (canSpeak)
         {
-            if (other.collider.CompareTag("Player") && Input.GetButtonDown("E")) {
-            Interact();
+            if (other.collider.CompareTag("Player")) {
+             playerDetected = true;
             }
         }
     }
-    public void Interact() {
-
+    public void OnTriggerExit(Collider other)
+    {
+        playerDetected = false;
     }
     void Update()
     {
-        
+        if (playerDetected && Input.GetKeyDown(KeyCode.E)) {
+            Interact();
+        }
+    }    
+    public void Interact() {
+
     }
 }

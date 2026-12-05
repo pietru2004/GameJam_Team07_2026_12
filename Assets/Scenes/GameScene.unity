@@ -560,13 +560,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 283811707}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.6423602, z: -0, w: 0.76640296}
+  m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1668550498}
-  m_LocalEulerAnglesHint: {x: 0, y: 79.936, z: 0}
+  m_Father: {fileID: 1483971662}
+  m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
 --- !u!136 &283811709
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -5684,6 +5684,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyScript
   hasBeenLit: 0
+  pos1Reached: 0
+  chasing: 0
+  speed: 0
+  escapePosition1: {fileID: 0}
+  escapePosition2: {fileID: 0}
 --- !u!65 &1429533592
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -6311,6 +6316,28 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
+--- !u!1 &1483971661 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2953006496154188749, guid: 788b57b91c070345e84de3047a535ad8, type: 3}
+  m_PrefabInstance: {fileID: 5155615260728639392}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1483971662 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 540348454526798762, guid: 788b57b91c070345e84de3047a535ad8, type: 3}
+  m_PrefabInstance: {fileID: 5155615260728639392}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1483971663
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1483971661}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a6abaa6826b3b1489ecff06b08a6271, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerRotation
 --- !u!43 &1486545757
 Mesh:
   m_ObjectHideFlags: 0
@@ -6667,11 +6694,6 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
---- !u!4 &1668550498 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 7971785269950801724, guid: 788b57b91c070345e84de3047a535ad8, type: 3}
-  m_PrefabInstance: {fileID: 5155615260728639392}
-  m_PrefabAsset: {fileID: 0}
 --- !u!43 &1689269057
 Mesh:
   m_ObjectHideFlags: 0
@@ -7634,10 +7656,13 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: 7971785269950801724, guid: 788b57b91c070345e84de3047a535ad8, type: 3}
-      insertIndex: 0
+    - targetCorrespondingSourceObject: {fileID: 540348454526798762, guid: 788b57b91c070345e84de3047a535ad8, type: 3}
+      insertIndex: -1
       addedObject: {fileID: 283811708}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2953006496154188749, guid: 788b57b91c070345e84de3047a535ad8, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1483971663}
   m_SourcePrefab: {fileID: 100100000, guid: 788b57b91c070345e84de3047a535ad8, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:

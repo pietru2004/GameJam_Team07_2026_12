@@ -3,7 +3,7 @@ using UnityEngine;
 [RequireComponent(typeof(Rigidbody))]
 public class RigidbodyPlayerController : MonoBehaviour
 {
-    public bool inDialogue = false;
+    
     [Header("Movement")]
     public float walkSpeed = 5f;
     public float runSpeed = 9f;
@@ -66,7 +66,7 @@ public class RigidbodyPlayerController : MonoBehaviour
                 return;
             }
         }
-        if (!inDialogue) { 
+
         Vector3 origin = transform.position + origin_offset;
         is_grounded = Physics.Raycast(origin, Vector3.down, transform.localScale.y * 0.5f + 0.1f, terrainLayers, QueryTriggerInteraction.Ignore);
 
@@ -94,7 +94,7 @@ public class RigidbodyPlayerController : MonoBehaviour
 
         isTouchingWall = false;
         Vector3 moveDir = move_velocity.normalized;
-            if (moveDir.sqrMagnitude > 0.01f && !is_grounded) {
+        if (moveDir.sqrMagnitude > 0.01f && !is_grounded) {
             Vector3 rayDir = Vector3.Cross(Vector3.up, moveDir).normalized;
 
             //https://docs.unity.com/en-us/engine/6000.3/script-reference/unityengine/physics/raycast
@@ -110,9 +110,24 @@ public class RigidbodyPlayerController : MonoBehaviour
                     wallNormal = hit.normal;
                 }
             }
-            }
         }
-        
+
+        if (can_wall_slide && isTouchingWall && rb.linearVelocity.y < 0)
+        {
+            Vector3 vel = rb.linearVelocity;
+            vel.y = Mathf.Max(vel.y, -wallSlideSpeed);
+            rb.linearVelocity = vel;
+        }
+
+        // Wall jump
+        if (can_wall_jump && Input.GetButtonDown("Jump") && isTouchingWall && !is_grounded)
+        {
+            Vector3 vel = rb.linearVelocity;
+            vel.x = wallNormal.x * wallJumpForce;
+            vel.z = wallNormal.z * wallJumpForce;
+            vel.y = wallJumpUpForce;
+            rb.linearVelocity = vel;
+        }
     }
 
     void FlyUpdate(float deltaTime)

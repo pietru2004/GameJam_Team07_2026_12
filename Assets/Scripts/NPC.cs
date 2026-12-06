@@ -46,7 +46,9 @@ public class NPC : MonoBehaviour
         }
     }    
     public void Interact() {
-        if (dialogueData == null) return;
+        if (dialogueData == null) {
+            return; 
+        }
         if (dialogueActive) {
             NextLine();
         }

@@ -20,7 +20,7 @@ public class CameraRectangle : MonoBehaviour, ICameraCustomDrag
     {
         Vector2 apos = rectTransform.anchoredPosition;
         float xpos = apos.x;
-        xpos = Mathf.Clamp(xpos, 0 - Screen.width/2, Screen.width/2);
+        xpos = Mathf.Clamp(xpos, 0 - Screen.width/2 - rectTransform.sizeDelta.x/2, Screen.width/2);
         apos.x = xpos;
 
         float ypos = apos.y;

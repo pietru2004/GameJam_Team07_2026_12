@@ -9,10 +9,11 @@ public class NPC : MonoBehaviour
 {
     public NPCDialogue dialogueData;
     public DialogueController dialogueUI;
-    [SerializeField]private GameObject canTalkFlag;
+    [SerializeField]private GameObject canTalkFlag= null;
     private bool isTyping = false;
     private int index = 0;
     public bool dialogueActive = false;
+    public bool isCollectible = false;
     private void Start()
     {
         dialogueUI = DialogueController.Instance;
@@ -57,6 +58,8 @@ public class NPC : MonoBehaviour
         index = 0;
         dialogueUI.SetNPCInfo(dialogueData.npcName);
         dialogueUI.ShowDialogue(true);
+        if (isCollectible) dialogueUI.ShowName(false);
+        else dialogueUI.ShowName(true);
         StartCoroutine(TypeLine());
     }
     IEnumerator TypeLine()

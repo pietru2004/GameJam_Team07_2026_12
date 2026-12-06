@@ -5,6 +5,7 @@ using UnityEngine;
 
 public class EnemyScript : MonoBehaviour
 {
+    public string playerTxt= "PlayerMain";
     public bool hasBeenLit = false;
     public bool pos1Reached = false;
     public bool chasing;
@@ -19,7 +20,7 @@ public class EnemyScript : MonoBehaviour
     void Start()
     {
         //this requieres Exact Player name - might have to change it for release
-        player = GameObject.Find("PlayerCapsule");
+        player = GameObject.Find(playerTxt);
         startPos = gameObject.transform.position;
         body = GetComponent<Rigidbody>();
         

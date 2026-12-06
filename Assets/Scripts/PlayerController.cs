@@ -13,6 +13,7 @@ public class RigidbodyPlayerController : MonoBehaviour
     public LayerMask terrainLayers;
     public Transform cameraTransform;
     public Vector3 origin_offset = new Vector3(0,-0.5f,0);
+    public Animator animator;
 
     [Header("Settings")]
     public bool can_fly = false;
@@ -65,6 +66,10 @@ public class RigidbodyPlayerController : MonoBehaviour
                 FlyUpdate(Time.deltaTime);
                 return;
             }
+        }
+
+        if (animator!=null){
+            animator.SetBool("walking",rb.linearVelocity.magnitude>0.2f);
         }
 
         Vector3 origin = transform.position + origin_offset;

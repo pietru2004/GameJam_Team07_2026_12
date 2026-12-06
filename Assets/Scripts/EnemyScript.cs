@@ -28,7 +28,6 @@ public class EnemyScript : MonoBehaviour
     //assuming Idle chase and escape behavior
     void Update()
     {
-        Debug.Log(Vector3.Distance(transform.position, player.transform.position));
         if (!chasing){
             chasing =  Vector3.Distance(transform.position, player.transform.position)<=player_detect_range;
         }

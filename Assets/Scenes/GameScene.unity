@@ -188,7 +188,7 @@ PrefabInstance:
       objectReference: {fileID: 11400000, guid: a0283a56db1f8de4981973baac7443f3, type: 2}
     - target: {fileID: 7614946251705937167, guid: 39e3c71b6ab3b4b4fa32c5fec67d0975, type: 3}
       propertyPath: dialogueActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7990161668956153288, guid: 39e3c71b6ab3b4b4fa32c5fec67d0975, type: 3}
       propertyPath: m_IsActive
@@ -1775,7 +1775,7 @@ PrefabInstance:
       objectReference: {fileID: 11400000, guid: c32854c5f37140b42af53a036a579826, type: 2}
     - target: {fileID: 7614946251705937167, guid: 39e3c71b6ab3b4b4fa32c5fec67d0975, type: 3}
       propertyPath: dialogueActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7990161668956153288, guid: 39e3c71b6ab3b4b4fa32c5fec67d0975, type: 3}
       propertyPath: m_IsActive

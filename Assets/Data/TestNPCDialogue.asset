@@ -17,5 +17,5 @@ MonoBehaviour:
   - TEST LINE 1
   - TEST LINE 2
   autoProgress: 0100
-  typeSpeed: 10
-  delay: 1
+  typeSpeed: 7
+  delay: 0.2

@@ -356,7 +356,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2797028758978589541, guid: fb0972f37eb8b414db3bcbaff481399c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 463065734}
   m_SourcePrefab: {fileID: 100100000, guid: fb0972f37eb8b414db3bcbaff481399c, type: 3}
 --- !u!43 &211747541
 Mesh:
@@ -1624,6 +1627,23 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
+--- !u!1 &463065732 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2797028758978589541, guid: fb0972f37eb8b414db3bcbaff481399c, type: 3}
+  m_PrefabInstance: {fileID: 137246843}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &463065734
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 463065732}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a1d9d07005af4f41b08ae8ca483af78, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CameraRectangle
 --- !u!4 &474954581 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6955164334051134898, guid: 6d1e8810f4729db4da244285f91feca1, type: 3}

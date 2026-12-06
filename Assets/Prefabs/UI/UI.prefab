@@ -531,6 +531,7 @@ GameObject:
   - component: {fileID: 8265431576833218999}
   - component: {fileID: 3664214127133088048}
   - component: {fileID: 7164713517923826752}
+  - component: {fileID: 5365735907229101899}
   m_Layer: 5
   m_Name: Red filter
   m_TagString: Untagged
@@ -595,6 +596,18 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &5365735907229101899
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2797028758978589541}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a1d9d07005af4f41b08ae8ca483af78, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CameraRectangle
 --- !u!1 &3222505404588368766
 GameObject:
   m_ObjectHideFlags: 0
@@ -967,6 +980,8 @@ GameObject:
   - component: {fileID: 2230441701397983989}
   - component: {fileID: 5513214632051889998}
   - component: {fileID: 6903181255545867024}
+  - component: {fileID: 5586233905222956592}
+  - component: {fileID: 8182362390221226753}
   m_Layer: 5
   m_Name: Canvas - PhotoMode
   m_TagString: Untagged
@@ -1057,6 +1072,33 @@ MonoBehaviour:
   m_BlockingMask:
     serializedVersion: 2
     m_Bits: 4294967295
+--- !u!114 &5586233905222956592
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6472081000509263397}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa9c09cb26efe11c5a5587e286e0a172, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ToggleUIOnInput
+  uiPanel: {fileID: 2797028758978589541}
+  buttonName: Photo
+--- !u!114 &8182362390221226753
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6472081000509263397}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97866ac612b5d9f43acb2df5b363d885, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CameraCustomDrag
+  objectToInteractWith: {fileID: 2797028758978589541}
 --- !u!1 &6699528807501460162
 GameObject:
   m_ObjectHideFlags: 0

@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7955204a4eae54343963560c77d95f98, type: 3}
   m_Name: Photo1Dialog
   m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
-  npcName: TEST
+  npcName: You
   dialogueLines:
   - '"This man appears to be consumed by the tree growing out of him. It is best
     to document this" '

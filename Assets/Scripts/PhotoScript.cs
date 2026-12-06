@@ -27,7 +27,7 @@ public class PhotoScript : MonoBehaviour
 
     void Update()
     {
-        if (Input.GetButton("Photo"))
+        if (Input.GetButton("Flash"))
         {
             StartCoroutine(DoPhoto());
         }

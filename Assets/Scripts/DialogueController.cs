@@ -6,6 +6,7 @@ public class DialogueController : MonoBehaviour
     public static DialogueController Instance { get; private set; }
     public GameObject dialoguePanel;
     public TMP_Text dialogueText, nameText;
+    public GameObject NameImage;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Awake()
     {
@@ -21,5 +22,8 @@ public class DialogueController : MonoBehaviour
     }
     public void SetDialogueText(string text) {
         dialogueText.text = text;
+    }
+    public void ShowName(bool show) {
+        NameImage.SetActive(show);
     }
 }

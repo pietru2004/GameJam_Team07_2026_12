@@ -1,4 +1,5 @@
 using System.Collections;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.UI;
 using static UnityEngine.Rendering.DebugUI;
@@ -6,11 +7,13 @@ using static UnityEngine.Rendering.DebugUI;
 public class PhotoScript : MonoBehaviour
 {
     [SerializeField]
-    float fadeInTime;
+    Light flashlight;
+    [SerializeField]
+    Collider lightCollider;
+    [SerializeField]
+    float activeTime;
     [SerializeField]
     float fadeOutTime;
-    [SerializeField]
-    Canvas canvas;
     //a sign of my great failure
     public GameObject photo1;
     public GameObject photo2;
@@ -18,13 +21,10 @@ public class PhotoScript : MonoBehaviour
     public GameObject photo4;
 
     public photos selectedPhoto;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
     }
 
-    // Update is called once per frame
     void Update()
     {
         if (Input.GetButton("Photo"))
@@ -35,6 +35,11 @@ public class PhotoScript : MonoBehaviour
     IEnumerator DoPhoto() {
         GameObject s = photo1;
         bool canPhoto = true;
+        flashlight.enabled = true;
+        lightCollider.enabled = true;
+        yield return new WaitForSeconds(activeTime);
+        flashlight.enabled = false;
+        lightCollider.enabled = false;
         switch (selectedPhoto)
         {
             case photos.photo1: break;
@@ -46,6 +51,7 @@ public class PhotoScript : MonoBehaviour
                 break;
         }
         if (canPhoto) {
+            
             Image photoImage = s.GetComponent<Image>();
             photoImage.enabled = true;
             yield return new WaitForSeconds(fadeOutTime);

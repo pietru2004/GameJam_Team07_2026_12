@@ -182,6 +182,10 @@ PrefabInstance:
       propertyPath: dialogueUI
       value: 
       objectReference: {fileID: 943979941}
+    - target: {fileID: 7990161668956153288, guid: 39e3c71b6ab3b4b4fa32c5fec67d0975, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8012724746565346370, guid: 39e3c71b6ab3b4b4fa32c5fec67d0975, type: 3}
       propertyPath: m_Name
       value: NPC
@@ -383,7 +387,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3222505404588368766, guid: fb0972f37eb8b414db3bcbaff481399c, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5322719631248313909, guid: fb0972f37eb8b414db3bcbaff481399c, type: 3}
       propertyPath: m_LocalPosition.x

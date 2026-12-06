@@ -119,6 +119,7 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+<<<<<<< HEAD
 --- !u!1 &78977945
 GameObject:
   m_ObjectHideFlags: 0
@@ -345,6 +346,8 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: 0}
+=======
+>>>>>>> 6fba3f41af602cb033e4a61275e48b3abaff20e4
 --- !u!1001 &1176752314
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -359,7 +362,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: baaf7a9a631ddd4459c5d2dce29f8968, type: 3}
       propertyPath: m_LocalPosition.y
+<<<<<<< HEAD
       value: 0.56
+=======
+      value: -1.2
+>>>>>>> 6fba3f41af602cb033e4a61275e48b3abaff20e4
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: baaf7a9a631ddd4459c5d2dce29f8968, type: 3}
       propertyPath: m_LocalPosition.z
@@ -529,6 +536,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 50, y: -30, z: 0}
+<<<<<<< HEAD
 --- !u!1 &1247289210
 GameObject:
   m_ObjectHideFlags: 0
@@ -962,6 +970,8 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: 0}
+=======
+>>>>>>> 6fba3f41af602cb033e4a61275e48b3abaff20e4
 --- !u!1 &2041872130
 GameObject:
   m_ObjectHideFlags: 0
@@ -1106,9 +1116,12 @@ SceneRoots:
   - {fileID: 2041872134}
   - {fileID: 1236916994}
   - {fileID: 1176752314}
+<<<<<<< HEAD
   - {fileID: 1436934454}
   - {fileID: 1419840439}
   - {fileID: 1921663419}
   - {fileID: 522632397}
   - {fileID: 78977949}
   - {fileID: 1247289214}
+=======
+>>>>>>> 6fba3f41af602cb033e4a61275e48b3abaff20e4
